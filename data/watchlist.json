@@ -1,0 +1,42 @@
+{
+  "tickers": [
+    {
+      "ticker": "ADBE",
+      "status": "ACTIVE",
+      "notes": "Monitoring for SMA10 breakout"
+    },
+    {
+      "ticker": "FTNT",
+      "status": "ACTIVE",
+      "notes": "Monitoring for SMA10 breakout"
+    },
+    {
+      "ticker": "EOG",
+      "status": "ACTIVE",
+      "notes": "Monitoring for SMA10 breakout"
+    },
+    {
+      "ticker": "BRK-B",
+      "status": "ACTIVE",
+      "notes": "Waiting for SMA10 breakout or dip to $465"
+    },
+    {
+      "ticker": "APA",
+      "status": "NEW_GEM",
+      "notes": "Hunter Discovery: Energy (QUALITY)",
+      "date": "2026-02-06"
+    },
+    {
+      "ticker": "DVN",
+      "status": "NEW_GEM",
+      "notes": "Hunter Discovery: Energy (QUALITY)",
+      "date": "2026-02-06"
+    },
+    {
+      "ticker": "PSX",
+      "status": "NEW_GEM",
+      "notes": "Hunter Discovery: Energy (QUALITY)",
+      "date": "2026-02-06"
+    }
+  ]
+}

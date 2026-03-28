@@ -1,0 +1,53 @@
+{
+  "date": "2026-03-11T16:02:41.349536",
+  "method": "Hierarchical Risk Parity (HRP)",
+  "weights": {
+    "EOG": 0.07,
+    "NVDA": 0.07,
+    "OPAP.AT": 0.07,
+    "VUAA.L": 0.07,
+    "CASH_BUFFER": 0.72
+  },
+  "security_filter": {
+    "blacklisted_tickers": [],
+    "blacklist_count": 0,
+    "graylisted_tickers": [
+      "EOG",
+      "NVDA",
+      "OPAP.AT",
+      "VUAA.L"
+    ],
+    "graylist_count": 4,
+    "capped_tickers": [
+      {
+        "ticker": "EOG",
+        "capped_weight": 0.07,
+        "reason": "Graylist Cap (Max 7% for SPECULATIVE/HYPER_GROWTH)"
+      },
+      {
+        "ticker": "NVDA",
+        "capped_weight": 0.07,
+        "reason": "Graylist Cap (Max 7% for SPECULATIVE/HYPER_GROWTH)"
+      },
+      {
+        "ticker": "OPAP.AT",
+        "capped_weight": 0.07,
+        "reason": "Graylist Cap (Max 7% for SPECULATIVE/HYPER_GROWTH)"
+      },
+      {
+        "ticker": "VUAA.L",
+        "capped_weight": 0.07,
+        "reason": "Graylist Cap (Max 7% for SPECULATIVE/HYPER_GROWTH)"
+      },
+      {
+        "ticker": "CASH_BUFFER",
+        "capped_weight": 0.72,
+        "reason": "Entropy Guard (Max 40% Base Cap)"
+      }
+    ],
+    "capped_count": 5
+  },
+  "metrics": {
+    "portfolio_cvar_proxy": 0.008394474349331823
+  }
+}

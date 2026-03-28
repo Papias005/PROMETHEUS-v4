@@ -1,0 +1,547 @@
+[
+  {
+    "date": "2025-12-24T19:20:56.021922",
+    "holdings": {
+      "AMD": {
+        "p_score": 8,
+        "z_score": 18.55118124428126,
+        "m_score": -2.445282159164782,
+        "pe": 213.50143157586837,
+        "status": "N/A"
+      },
+      "NVDA": {
+        "p_score": 7,
+        "z_score": 89.65710793112449,
+        "m_score": -0.9570423826548902,
+        "pe": 62.84038418265642,
+        "status": "N/A"
+      },
+      "OPAP": {
+        "p_score": 7,
+        "z_score": 5.209874466637022,
+        "m_score": -2.615947023791626,
+        "pe": 13.671547151167818,
+        "status": "N/A"
+      },
+      "TLN": {
+        "p_score": 6,
+        "z_score": 3.234707765257688,
+        "m_score": null,
+        "pe": 17.659856801603205,
+        "status": "N/A"
+      },
+      "VUAA": {
+        "p_score": null,
+        "z_score": null,
+        "m_score": null,
+        "pe": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-24T19:22:56.806560",
+    "holdings": {
+      "AMD": {
+        "p_score": 8,
+        "z_score": 18.55582239384379,
+        "m_score": -2.445282159164782,
+        "pe": 213.55638437050578,
+        "status": "N/A"
+      },
+      "NVDA": {
+        "p_score": 7,
+        "z_score": 89.62288641842694,
+        "m_score": -0.9570423826548902,
+        "pe": 62.8151265650933,
+        "status": "N/A"
+      },
+      "OPAP": {
+        "p_score": 7,
+        "z_score": 5.209874466637022,
+        "m_score": -2.615947023791626,
+        "pe": 13.671547151167818,
+        "status": "N/A"
+      },
+      "TLN": {
+        "p_score": 6,
+        "z_score": 3.2343590974890932,
+        "m_score": null,
+        "pe": 17.657109034068135,
+        "status": "N/A"
+      },
+      "VUAA": {
+        "p_score": null,
+        "z_score": null,
+        "m_score": null,
+        "pe": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-24T20:17:21.596752",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "p_score": 8,
+        "z_score": 18.55582239384379,
+        "m_score": -2.445282159164782,
+        "magic_yield": 0.005909127890798998,
+        "roic": 0.8581443298969073,
+        "pe": 213.55638437050578
+      },
+      "NVDA": {
+        "role": "satellite",
+        "p_score": 7,
+        "z_score": 89.62288641842694,
+        "m_score": -0.9570423826548902,
+        "magic_yield": 0.018374424243364097,
+        "roic": 10.434992570579494,
+        "pe": 62.8151265650933
+      },
+      "OPAP": {
+        "role": "core",
+        "p_score": 7,
+        "z_score": 5.209874466637022,
+        "m_score": -2.615947023791626,
+        "magic_yield": 0.09658077506219802,
+        "roic": 10.864846829510537,
+        "pe": 13.671547151167818
+      },
+      "TLN": {
+        "role": "satellite",
+        "p_score": 6,
+        "z_score": 3.2343590974890932,
+        "m_score": null,
+        "magic_yield": 0.0654574909422981,
+        "roic": 0.42771084337349397,
+        "pe": 17.657109034068135
+      },
+      "VUAA": {
+        "role": "core",
+        "p_score": null,
+        "z_score": null,
+        "m_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "pe": null
+      }
+    }
+  },
+  {
+    "date": "2025-12-24T21:19:39.095314",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "p_score": 8,
+        "z_score": 18.537708081543222,
+        "m_score": -2.445282159164782,
+        "magic_yield": 0.005915039471298404,
+        "roic": 0.8581443298969073,
+        "pe": 213.34190473126142
+      },
+      "NVDA": {
+        "role": "satellite",
+        "p_score": 7,
+        "z_score": 89.88541054915757,
+        "m_score": -0.9570423826548902,
+        "magic_yield": 0.018318024815101103,
+        "roic": 10.434992570579494,
+        "pe": 63.008885799341385
+      },
+      "OPAP": {
+        "role": "core",
+        "p_score": 7,
+        "z_score": 5.209874466637022,
+        "m_score": -2.615947023791626,
+        "magic_yield": 0.09658077506219802,
+        "roic": 10.864846829510537,
+        "pe": 13.671547151167818
+      },
+      "TLN": {
+        "role": "satellite",
+        "p_score": 6,
+        "z_score": 3.2220440164973576,
+        "m_score": null,
+        "magic_yield": 0.06576658359797559,
+        "roic": 0.42771084337349397,
+        "pe": 17.56005681763527
+      },
+      "VUAA": {
+        "role": "core",
+        "p_score": null,
+        "z_score": null,
+        "m_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "pe": null
+      }
+    }
+  },
+  {
+    "date": "2025-12-24T21:24:25.214941",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "p_score": 8,
+        "z_score": 18.537708081543222,
+        "m_score": -2.445282159164782,
+        "magic_yield": 0.005915039471298404,
+        "roic": 0.8581443298969073,
+        "pe": 213.34190473126142
+      },
+      "NVDA": {
+        "role": "satellite",
+        "p_score": 7,
+        "z_score": 89.88541054915757,
+        "m_score": -0.9570423826548902,
+        "magic_yield": 0.018318024815101103,
+        "roic": 10.434992570579494,
+        "pe": 63.008885799341385
+      },
+      "OPAP": {
+        "role": "core",
+        "p_score": 7,
+        "z_score": 5.209874466637022,
+        "m_score": -2.615947023791626,
+        "magic_yield": 0.09658077506219802,
+        "roic": 10.864846829510537,
+        "pe": 13.671547151167818
+      },
+      "TLN": {
+        "role": "satellite",
+        "p_score": 6,
+        "z_score": 3.2220440164973576,
+        "m_score": null,
+        "magic_yield": 0.06576658359797559,
+        "roic": 0.42771084337349397,
+        "pe": 17.56005681763527
+      },
+      "VUAA": {
+        "role": "core",
+        "p_score": null,
+        "z_score": null,
+        "m_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "pe": null
+      }
+    }
+  },
+  {
+    "date": "2025-12-24T21:27:33.988465",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.005915039471298404,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018318024815101103,
+        "roic": 10.434992570579494,
+        "status": "MANIPULATOR"
+      },
+      "OPAP": {
+        "role": "core",
+        "m_score": -2.615947023791626,
+        "p_score": 7,
+        "magic_yield": 0.09658077506219802,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.06576658359797559,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-25T01:31:41.211789",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.005915039471298404,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018318024815101103,
+        "roic": 10.434992570579494,
+        "status": "FRAUD_RISK"
+      },
+      "OPAP.AT": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.09658077506219802,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.06576658359797559,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-31T20:28:42.484542",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.005877775843673496,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018281741984572098,
+        "roic": 10.434992570579494,
+        "status": "FRAUD_RISK"
+      },
+      "OPAP.AT": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.09388693298856296,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.06646833878231413,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA.L": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-31T20:40:18.962289",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.0058726476228062,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018292854262394964,
+        "roic": 10.434992570579494,
+        "status": "FRAUD_RISK"
+      },
+      "OPAP.AT": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.09388693298856296,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.0663488488147954,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA.L": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-31T20:45:40.293306",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.005869209368317441,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018276655359468087,
+        "roic": 10.434992570579494,
+        "status": "FRAUD_RISK"
+      },
+      "OPAP.AT": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.09388693298856296,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.06638315807224289,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA.L": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2025-12-31T21:40:16.452536",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.005869209368317441,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018276655359468087,
+        "roic": 10.434992570579494,
+        "status": "FRAUD_RISK"
+      },
+      "OPAP.AT": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.09388693298856296,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.06638315807224289,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA.L": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  },
+  {
+    "date": "2026-01-01T01:14:47.776757",
+    "holdings": {
+      "AMD": {
+        "role": "satellite",
+        "m_score": -2.445282159164782,
+        "p_score": 7,
+        "magic_yield": 0.005939225543203781,
+        "roic": 0.8581443298969073,
+        "status": "OK"
+      },
+      "NVDA": {
+        "role": "satellite",
+        "m_score": -0.9570423826548902,
+        "p_score": 7,
+        "magic_yield": 0.018524882053475206,
+        "roic": 10.434992570579494,
+        "status": "FRAUD_RISK"
+      },
+      "OPAP.AT": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.09388693298856296,
+        "roic": 10.864846829510537,
+        "status": "OK"
+      },
+      "TLN": {
+        "role": "satellite",
+        "m_score": null,
+        "p_score": 7,
+        "magic_yield": 0.06707229967585765,
+        "roic": 0.42771084337349397,
+        "status": "OK"
+      },
+      "VUAA.L": {
+        "role": "core",
+        "m_score": null,
+        "p_score": null,
+        "magic_yield": null,
+        "roic": null,
+        "status": "ETF"
+      }
+    }
+  }
+]

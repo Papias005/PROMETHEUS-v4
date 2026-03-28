@@ -1,0 +1,69 @@
+{
+  "date": "2026-02-24T03:40:32.966268",
+  "holdings": {
+    "EOG": {
+      "status": "SPECULATIVE",
+      "verdict": "SPECULATIVE",
+      "f_score": 7,
+      "m_score": -3.1033432240225665,
+      "fraud_risk": "CLEAR",
+      "margin_pct": null,
+      "volatility_impact": "N/A (No Portfolio Context)",
+      "growth_anomaly": false
+    },
+    "NVDA": {
+      "status": "SPECULATIVE",
+      "verdict": "SPECULATIVE",
+      "f_score": 7,
+      "m_score": -0.9490976441745487,
+      "fraud_risk": "HYPER_GROWTH_WARNING",
+      "margin_pct": null,
+      "volatility_impact": "N/A (No Portfolio Context)",
+      "growth_anomaly": false
+    },
+    "OPAP.AT": {
+      "status": "SPECULATIVE",
+      "verdict": "SPECULATIVE",
+      "f_score": 7,
+      "m_score": -3.1762029041330155,
+      "fraud_risk": "CLEAR",
+      "margin_pct": null,
+      "volatility_impact": "N/A (No Portfolio Context)",
+      "growth_anomaly": false
+    },
+    "VUAA.L": {
+      "status": "SPECULATIVE",
+      "verdict": "SPECULATIVE",
+      "f_score": null,
+      "m_score": null,
+      "fraud_risk": "N/A",
+      "margin_pct": null,
+      "volatility_impact": "N/A (No Portfolio Context)",
+      "growth_anomaly": false
+    },
+    "MA": {
+      "status": "SPECULATIVE",
+      "verdict": "SPECULATIVE",
+      "f_score": 7,
+      "m_score": -2.55430146718776,
+      "fraud_risk": "CLEAR",
+      "margin_pct": null,
+      "volatility_impact": "N/A (No Portfolio Context)",
+      "growth_anomaly": false
+    }
+  },
+  "blacklist": [],
+  "graylist": [
+    "EOG",
+    "NVDA",
+    "OPAP.AT",
+    "VUAA.L",
+    "MA"
+  ],
+  "summary": {
+    "total_audited": 1,
+    "blacklist_count": 0,
+    "graylist_count": 1,
+    "clean_count": 0
+  }
+}

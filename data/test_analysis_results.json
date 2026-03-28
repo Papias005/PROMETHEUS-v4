@@ -1,0 +1,35 @@
+{
+  "date": "2026-02-22T03:36:30.301907",
+  "holdings": {
+    "AAPL": {
+      "status": "DATA_ERROR",
+      "verdict": "STRATEGIC BUY",
+      "f_score": 8,
+      "m_score": -2.5,
+      "fraud_risk": "CLEAR",
+      "margin_pct": 15.0,
+      "volatility_impact": "UNKNOWN",
+      "growth_anomaly": false
+    },
+    "NVDA": {
+      "status": "SPECULATIVE",
+      "verdict": "SPECULATIVE",
+      "f_score": 9,
+      "m_score": -1.8,
+      "fraud_risk": "HYPER_GROWTH_WARNING",
+      "margin_pct": 40.0,
+      "volatility_impact": "UNKNOWN",
+      "growth_anomaly": false
+    }
+  },
+  "blacklist": [],
+  "graylist": [
+    "NVDA"
+  ],
+  "summary": {
+    "total_audited": 1,
+    "blacklist_count": 0,
+    "graylist_count": 1,
+    "clean_count": 0
+  }
+}

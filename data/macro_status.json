@@ -1,0 +1,11 @@
+{
+    "date": "2026-02-11",
+    "regime_name": "Regime_2_Reflation",
+    "metrics": {
+        "inflation_yoy": 3.03,
+        "unemployment_rate": 4.4,
+        "sahm_indicator": 0.33,
+        "ten_year_yield": 4.21,
+        "equity_risk_premium": 0.055
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "cash": 556.01,
+    "holdings": [
+        {
+            "ticker": "NVDA",
+            "quantity": 1.0,
+            "avg_price": 176.34325,
+            "currency": "USD",
+            "role": "satellite"
+        },
+        {
+            "ticker": "OPAP.AT",
+            "quantity": 1.0,
+            "avg_price": 22.0,
+            "currency": "EUR"
+        },
+        {
+            "ticker": "VUAA.L",
+            "quantity": 1.0,
+            "avg_price": 127.5,
+            "currency": "GBP",
+            "role": "core"
+        },
+        {
+            "ticker": "EOG",
+            "quantity": 0,
+            "avg_price": 0,
+            "currency": "USD",
+            "role": "satellite"
+        }
+    ]
+}
